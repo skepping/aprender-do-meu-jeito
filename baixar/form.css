@@ -19,3 +19,10 @@
 .form-layout .success{padding:1rem 0}
 @media(max-width:700px){.form-layout{grid-template-columns:1fr;gap:1.15rem}.form-aside{padding:1.1rem 1.2rem}.form-aside img{display:none}.form-layout h1{margin-bottom:.5rem}}
 @media(max-width:700px){.form-aside{background:transparent;padding:0}.form-aside p{display:none}#cadastro h2{margin:0}}
+
+.form-layout .survey-block{padding:clamp(1rem,3vw,1.5rem);margin:1.3rem 0;background:#edf7ff;border:1px solid #c7dce8;border-top:5px solid #39aee4;border-radius:1rem}
+.form-layout .survey-block:last-of-type{background:#eef8f2;border-color:#bddbcb;border-top-color:#499679}
+.form-layout .survey-block h2{font-size:1.3rem;margin:0 0 .5rem}
+.form-layout .survey-block .choice{border-radius:.55rem;background:#fff;margin:.4rem 0;padding:.7rem;align-items:baseline}
+.form-layout .form-jumps{display:flex;gap:.75rem;flex-wrap:wrap;margin:1rem 0}
+.form-jumps a{color:#174f83;text-decoration:underline;font-weight:bold}
